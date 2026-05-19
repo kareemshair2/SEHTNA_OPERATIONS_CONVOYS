@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدليل التشغيلي للقوافل الطبية | جمعية صناع الحياة</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==================== OVERLAY (Mobile Sidebar) ==================== -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-brand">
+                <i class="fas fa-heart-pulse"></i>
+                <span>الدليل التشغيلي</span>
+            </div>
+            <button class="sidebar-close" id="sidebarClose" aria-label="إغلاق القائمة">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div class="nav-section">
+                <span class="nav-label">المحتويات</span>
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active"><span class="nav-num">00</span> البداية</a></li>
+                    <li><a href="#intro" class="nav-link"><span class="nav-num">01</span> المقدمة</a></li>
+                    <li><a href="#about" class="nav-link"><span class="nav-num">02</span> نبذة عن الملف الطبي</a></li>
+                    <li><a href="#goals" class="nav-link"><span class="nav-num">03</span> أهداف القوافل الطبية</a></li>
+                    <li><a href="#target" class="nav-link"><span class="nav-num">04</span> الفئات المستهدفة</a></li>
+                    <li><a href="#docs" class="nav-link"><span class="nav-num">05</span> التوثيق والمتابعة</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <span class="nav-label">الهيكل التنظيمي</span>
+                <ul class="nav-list">
+                    <li><a href="#structure" class="nav-link"><span class="nav-num">06</span> الهيكل التنظيمي للقافلة</a></li>
+                    <li><a href="#coordinator" class="nav-link sub"><span class="nav-num">06.1</span> المتابع المركزي</a></li>
+                    <li><a href="#leader" class="nav-link sub"><span class="nav-num">06.2</span> قائد القافلة</a></li>
+                    <li><a href="#contracts" class="nav-link sub"><span class="nav-num">06.2.1</span> فريق التعاقدات</a></li>
+                    <li><a href="#pharma-prep" class="nav-link sub"><span class="nav-num">06.2.2</span> فريق الأدوية</a></li>
+                    <li><a href="#org-team" class="nav-link sub"><span class="nav-num">06.3</span> فريق التنظيم</a></li>
+                    <li><a href="#data-team" class="nav-link sub"><span class="nav-num">06.4</span> فريق البيانات</a></li>
+                    <li><a href="#medical-team" class="nav-link sub"><span class="nav-num">06.5</span> الفريق الطبي</a></li>
+                    <li><a href="#pharmacy" class="nav-link sub"><span class="nav-num">06.6</span> فريق الصيدلية</a></li>
+                    <li><a href="#referrals" class="nav-link sub"><span class="nav-num">06.7</span> فريق التحويلات</a></li>
+                    <li><a href="#logistics" class="nav-link sub"><span class="nav-num">06.8</span> فريق اللوجستيات</a></li>
+                    <li><a href="#media" class="nav-link sub"><span class="nav-num">06.9</span> فريق الإعلام</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>جمعية صناع الحياة</p>
+            <p>محافظة المنوفية</p>
+        </div>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="main-content">
+
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="top-bar-title">الدليل التشغيلي</div>
+            <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع">
+                <i class="fas fa-moon" id="themeIcon"></i>
+            </button>
+        </div>
+
+        <!-- ==================== HERO SECTION ==================== -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="hero-icon">
+                    <i class="fas fa-heart-pulse"></i>
+                </div>
+                <span class="hero-badge">جمعية صناع الحياة — محافظة المنوفية</span>
+                <h1 class="hero-title">الدليل التشغيلي للقوافل الطبية</h1>
+                <p class="hero-desc">
+                    دليل تنظيمي وتشغيلي شامل لإدارة القوافل الطبية، يوضح خطوات التخطيط والتنفيذ والمتابعة
+                    لضمان تقديم خدمة صحية منظمة وآمنة وفعالة للأسر الأكثر احتياجاً.
+                </p>
+                <a href="#intro" class="hero-btn">
+                    <span>ابدأ القراءة</span>
+                    <i class="fas fa-arrow-down"></i>
+                </a>
+            </div>
+            <div class="hero-decoration"></div>
+        </section>
+
+        <!-- ==================== SECTION 01: INTRO ==================== -->
+        <section class="section" id="intro">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-number">01</span>
+                    <h2 class="section-title">المقدمة</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p class="lead-text">
+                        يأتي هذا الدليل التشغيلي لتنظيم آلية عمل القوافل الطبية التابعة للملف الطبي في 
+                        <strong>جمعية صناع الحياة — محافظة المنوفية</strong>، بهدف توحيد إجراءات العمل ورفع كفاءة الخدمات الطبية المقدمة للأسر المستفيدة داخل القرى والمناطق الأكثر احتياجاً.
+                    </p>
+
+                    <p>
+                        يهدف الدليل إلى توضيح خطوات التخطيط والتنفيذ والمتابعة الخاصة بالقوافل الطبية، بداية من اختيار القرية المستهدفة وتجهيزات ما قبل القافلة، مروراً بإدارة يوم القافلة وتنظيم الفرق المختلفة، وحتى أعمال التوثيق والمتابعة بعد انتهاء القافلة.
+                    </p>
+                </div>
+
+                <div class="info-box info">
+                    <div class="info-box-icon"><i class="fas fa-lightbulb"></i></div>
+                    <div class="info-box-content">
+                        <h4>يساهم هذا الدليل في:</h4>
+                        <ul class="check-list">
+                            <li>توحيد آليات التشغيل بين جميع فرق العمل.</li>
+                            <li>ضمان جودة الخدمة الطبية المقدمة للمستفيدين.</li>
+                            <li>تنظيم الأدوار والمسؤوليات داخل القافلة.</li>
+                            <li>تحسين إدارة البيانات والتوثيق والمتابعة.</li>
+                            <li>تحقيق الاستفادة القصوى من الموارد الطبية والبشرية المتاحة.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <p>
+                        ويُعد هذا الدليل مرجعاً تنظيمياً وتشغيلياً لجميع أعضاء ومتطوعي الملف الطبي المشاركين في إعداد وتنفيذ القوافل الطبية، بما يضمن تقديم خدمة صحية منظمة وآمنة وفعالة داخل المجتمع.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 02: ABOUT ==================== -->
+        <section class="section section-alt" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">نبذة عن الملف الطبي</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p class="lead-text">
+                        يُعد الملف الطبي أحد الملفات الخدمية التابعة لـ <strong>جمعية صناع الحياة بمحافظة المنوفية</strong>، ويهدف إلى تقديم الدعم والخدمات الصحية للأسر الأكثر احتياجاً، من خلال تنفيذ مجموعة متنوعة من الأنشطة والمبادرات الطبية داخل القرى والمراكز المختلفة بالمحافظة.
+                    </p>
+
+                    <p>
+                        يعمل الملف الطبي على تحسين جودة الرعاية الصحية المقدمة للمستفيدين، من خلال توفير خدمات الكشف والعلاج والتحويلات الطبية، بالإضافة إلى تنظيم القوافل الطبية، ودعم الحالات المرضية، وتوفير الأدوية والمستلزمات الطبية وفقاً للاحتياج.
+                    </p>
+
+                    <p>
+                        كما يعتمد الملف الطبي على العمل المؤسسي والتنظيمي من خلال فرق متخصصة من المتطوعين والأطباء والشركاء الطبيين، مع الاهتمام بتوثيق الخدمات والمتابعة المستمرة للحالات لضمان تحقيق أفضل أثر صحي ومجتمعي.
+                    </p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-truck-medical"></i></div>
+                        <h4>تنظيم القوافل الطبية</h4>
+                        <p>تنظيم قوافل طبية متعددة التخصصات تصل إلى القرى الأكثر احتياجاً.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-hand-holding-medical"></i></div>
+                        <h4>المساعدات الطبية</h4>
+                        <p>تقديم المساعدات الطبية والعلاجية للحالات المستفيدة.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-file-medical"></i></div>
+                        <h4>إدارة التحويلات</h4>
+                        <p>إدارة التحويلات الطبية للحالات التي تحتاج تدخلات متقدمة.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-pills"></i></div>
+                        <h4>الصيدلية الطبية</h4>
+                        <p>توفير الأدوية من خلال الصيدلية الطبية وفقاً للاحتياج.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-handshake"></i></div>
+                        <h4>بناء الشراكات</h4>
+                        <p>بناء شراكات وتعاقدات مع الجهات الطبية المختلفة.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-user-nurse"></i></div>
+                        <h4>متابعة الحالات</h4>
+                        <p>متابعة الحالات المرضية وتقديم الدعم الصحي اللازم.</p>
+                    </div>
+                </div>
+
+                <div class="content-block">
+                    <p>
+                        ويعمل الملف الطبي وفق رؤية تهدف إلى الوصول لخدمة صحية أكثر تنظيماً واستدامة للفئات المستحقة داخل المجتمع.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 03: GOALS ==================== -->
+        <section class="section" id="goals">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-number">03</span>
+                    <h2 class="section-title">أهداف القوافل الطبية</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p class="lead-text">
+                        تهدف القوافل الطبية التابعة للملف الطبي في جمعية صناع الحياة بمحافظة المنوفية إلى تقديم خدمات صحية متكاملة للأسر الأكثر احتياجاً داخل القرى والمناطق المستهدفة، بما يساهم في تحسين مستوى الرعاية الصحية والوصول إلى الفئات التي تعاني من نقص الخدمات الطبية.
+                    </p>
+                </div>
+
+                <div class="goals-list">
+                    <div class="goal-item">
+                        <div class="goal-num">01</div>
+                        <div class="goal-content">
+                            <h4>توفير خدمات الكشف الطبي</h4>
+                            <p>توفير خدمات الكشف الطبي المجاني أو منخفض التكلفة في مختلف التخصصات الطبية.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">02</div>
+                        <div class="goal-content">
+                            <h4>الوصول للمناطق الأكثر احتياجاً</h4>
+                            <p>الوصول إلى القرى والمناطق الأكثر احتياجاً والتي تعاني من ضعف الخدمات الصحية.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">03</div>
+                        <div class="goal-content">
+                            <h4>الاكتشاف المبكر للأمراض</h4>
+                            <p>المساهمة في الاكتشاف المبكر للأمراض والحالات التي تحتاج إلى تدخل طبي أو متابعة مستمرة.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">04</div>
+                        <div class="goal-content">
+                            <h4>توفير الأدوية والعلاج</h4>
+                            <p>توفير الأدوية والعلاج للحالات المستفيدة وفقاً للاحتياج والإمكانات المتاحة.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">05</div>
+                        <div class="goal-content">
+                            <h4>تحويل الحالات المتقدمة</h4>
+                            <p>تحويل الحالات التي تحتاج إلى فحوصات أو تدخلات متقدمة إلى الجهات الطبية المناسبة.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">06</div>
+                        <div class="goal-content">
+                            <h4>تخفيف العبء المادي</h4>
+                            <p>تخفيف العبء المادي عن الأسر غير القادرة من خلال تقديم الدعم الطبي والعلاجي.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">07</div>
+                        <div class="goal-content">
+                            <h4>تعزيز الوعي الصحي</h4>
+                            <p>تعزيز الوعي الصحي لدى الأهالي من خلال التوعية والإرشاد الطبي أثناء القوافل.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">08</div>
+                        <div class="goal-content">
+                            <h4>بناء قاعدة بيانات صحية</h4>
+                            <p>بناء قاعدة بيانات صحية تساعد في متابعة الحالات وقياس أثر الخدمات المقدمة.</p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-num">09</div>
+                        <div class="goal-content">
+                            <h4>دعم العمل المجتمعي والتطوعي</h4>
+                            <p>دعم العمل المجتمعي والتطوعي من خلال إشراك الفرق الطبية والمتطوعين في تقديم الخدمات الصحية.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="info-box success">
+                    <div class="info-box-icon"><i class="fas fa-bullseye"></i></div>
+                    <div class="info-box-content">
+                        <p>وتسعى القوافل الطبية إلى تقديم خدمة صحية منظمة وآمنة تحقق أكبر استفادة ممكنة للمستفيدين، مع الالتزام بمعايير الجودة والتنظيم داخل جميع مراحل التنفيذ.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 04: TARGET GROUPS ==================== -->
+        <section class="section section-alt" id="target">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-number">04</span>
+                    <h2 class="section-title">الفئات المستهدفة في القوافل الطبية</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p class="lead-text">
+                        تستهدف القوافل الطبية التابعة للملف الطبي في جمعية صناع الحياة بمحافظة المنوفية تقديم الخدمات الصحية للفئات الأكثر احتياجاً داخل القرى والمناطق المستهدفة، مع التركيز على الحالات التي تواجه صعوبة في الحصول على الرعاية الطبية المناسبة.
+                    </p>
+                </div>
+
+                <div class="target-grid">
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-people-roof"></i></div>
+                        <h4>الأسر الأولى بالرعاية</h4>
+                        <p>الأسر الأولى بالرعاية والأسر غير القادرة.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-map-location-dot"></i></div>
+                        <h4>المناطق النائية</h4>
+                        <p>سكان القرى والمناطق التي تعاني من نقص أو ضعف الخدمات الطبية.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-person-cane"></i></div>
+                        <h4>كبار السن</h4>
+                        <p>كبار السن وأصحاب الأمراض المزمنة.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-child"></i></div>
+                        <h4>الأطفال</h4>
+                        <p>الأطفال الذين يحتاجون إلى متابعة طبية أو علاجية.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-person-pregnant"></i></div>
+                        <h4>السيدات</h4>
+                        <p>السيدات، خاصة في تخصصات النساء والتوليد والتوعية الصحية.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-stethoscope"></i></div>
+                        <h4>الكشف المبكر</h4>
+                        <p>الحالات التي تحتاج إلى كشف مبكر أو متابعة دورية.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-hand-holding-dollar"></i></div>
+                        <h4>غير القادرين</h4>
+                        <p>المرضى غير القادرين على تحمل تكاليف الكشف أو العلاج.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-hospital-user"></i></div>
+                        <h4>التحويلات الطبية</h4>
+                        <p>الحالات التي تحتاج إلى تحويلات طبية أو تدخلات تخصصية.</p>
+                    </div>
+                    <div class="target-card">
+                        <div class="target-icon"><i class="fas fa-wheelchair"></i></div>
+                        <h4>ذوو الاحتياجات الخاصة</h4>
+                        <p>ذوو الاحتياجات الخاصة والحالات الإنسانية وفقاً لتقدير فريق العمل.</p>
+                    </div>
+                </div>
+
+                <div class="info-box info">
+                    <div class="info-box-icon"><i class="fas fa-circle-info"></i></div>
+                    <div class="info-box-content">
+                        <p>ويتم تقديم الخدمات الطبية وفقاً لاحتياجات كل منطقة والفئات الأكثر احتياجاً بها، مع الالتزام بمبادئ العدالة في تقديم الخدمة وتنظيم الاستفادة داخل القوافل الطبية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 05: DOCUMENTATION ==================== -->
+        <section class="section" id="docs">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-number">05</span>
+                    <h2 class="section-title">أهمية التوثيق والمتابعة</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p class="lead-text">
+                        يساعد التوثيق والمتابعة على تنظيم العمل داخل القوافل الطبية وضمان تقديم الخدمة بشكل دقيق ومنظم، من خلال تسجيل بيانات الحالات والخدمات المقدمة ومتابعة الحالات التي تحتاج إلى استكمال علاج أو تحويلات طبية.
+                    </p>
+                </div>
+
+                <div class="docs-features">
+                    <div class="doc-feature">
+                        <div class="doc-feature-icon"><i class="fas fa-clipboard-list"></i></div>
+                        <h4>تسجيل البيانات</h4>
+                        <p>تسجيل بيانات الحالات والخدمات المقدمة بشكل دقيق ومنظم.</p>
+                    </div>
+                    <div class="doc-feature">
+                        <div class="doc-feature-icon"><i class="fas fa-chart-line"></i></div>
+                        <h4>إعداد التقارير</h4>
+                        <p>إعداد التقارير الدورية لقياس أثر القوافل وتحسين جودة الخدمات.</p>
+                    </div>
+                    <div class="doc-feature">
+                        <div class="doc-feature-icon"><i class="fas fa-shield-halved"></i></div>
+                        <h4>حماية البيانات</h4>
+                        <p>الحفاظ على سرية بيانات المستفيدين وضمان خصوصيتها.</p>
+                    </div>
+                </div>
+
+                <div class="info-box warning">
+                    <div class="info-box-icon"><i class="fas fa-triangle-exclamation"></i></div>
+                    <div class="info-box-content">
+                        <p>كما يساهمان في إعداد التقارير، قياس أثر القوافل، وتحسين جودة الخدمات المقدمة مع الحفاظ على سرية بيانات المستفيدين.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION 06: ORGANIZATIONAL STRUCTURE ==================== -->
+        <section class="section section-alt" id="structure">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-number">06</span>
+                    <h2 class="section-title">الهيكل التنظيمي للقافلة الطبية</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p class="lead-text">
+                        يهدف الهيكل التنظيمي للقافلة الطبية إلى توزيع الأدوار والمسؤوليات بين فرق العمل المختلفة، بما يضمن تنظيم سير العمل وتقديم الخدمة الطبية بصورة فعالة وآمنة داخل القافلة.
+                    </p>
+                </div>
+
+                <!-- Structure Overview -->
+                <div class="structure-overview">
+                    <div class="structure-main">
+                        <div class="structure-box leader-box">
+                            <i class="fas fa-user-tie"></i>
+                            <span>قائد القافلة</span>
+                        </div>
+                        <div class="structure-connector"></div>
+                        <div class="structure-box coordinator-box">
+                            <i class="fas fa-user-shield"></i>
+                            <span>المتابع المركزي</span>
+                        </div>
+                    </div>
+                    <p class="structure-caption">يعمل جميع أفراد القافلة تحت إشراف ومتابعة مباشرة من المتابع المركزي وقائد القافلة</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.1: CENTRAL COORDINATOR ==================== -->
+        <section class="section" id="coordinator">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.1</span>
+                    <h3 class="section-title">المتابع المركزي للقافلة</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p>يُعد المتابع المركزي حلقة الوصل بين إدارة الملف الطبي وفريق القافلة، ويكون مسؤولاً عن:</p>
+                </div>
+
+                <div class="responsibilities-list">
+                    <div class="resp-item">
+                        <div class="resp-check"><i class="fas fa-check"></i></div>
+                        <p>متابعة تنفيذ جميع مراحل التجهيز والتنفيذ الخاصة بالقافلة.</p>
+                    </div>
+                    <div class="resp-item">
+                        <div class="resp-check"><i class="fas fa-check"></i></div>
+                        <p>التأكد من الالتزام بالخطة التشغيلية والـ Timeline المحدد.</p>
+                    </div>
+                    <div class="resp-item">
+                        <div class="resp-check"><i class="fas fa-check"></i></div>
+                        <p>متابعة تنفيذ المهام الخاصة بكل فريق.</p>
+                    </div>
+                    <div class="resp-item">
+                        <div class="resp-check"><i class="fas fa-check"></i></div>
+                        <p>التدخل لحل المشكلات التشغيلية والتنسيق بين الفرق المختلفة.</p>
+                    </div>
+                    <div class="resp-item">
+                        <div class="resp-check"><i class="fas fa-check"></i></div>
+                        <p>مراجعة الجاهزية قبل يوم القافلة.</p>
+                    </div>
+                    <div class="resp-item">
+                        <div class="resp-check"><i class="fas fa-check"></i></div>
+                        <p>متابعة رفع التقارير والاستمارات بعد انتهاء القافلة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.2: CARAVAN LEADER ==================== -->
+        <section class="section section-alt" id="leader">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.2</span>
+                    <h3 class="section-title">قائد القافلة</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p>المسؤول عن الإشراف العام على القافلة أثناء التنفيذ، والتنسيق المباشر بين جميع فرق العمل داخل القافلة.</p>
+                    <p class="sub-text">ويندرج تحت قائد القافلة الفرق التالية:</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.2.1: CONTRACTS TEAM ==================== -->
+        <section class="section" id="contracts">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.2.1</span>
+                    <h3 class="section-title">فريق التعاقدات والتنسيق الطبي</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-file-signature"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>التواصل مع الأطباء والجهات الطبية المشاركة بالقافلة.</li>
+                        <li>تأكيد التخصصات الطبية المطلوبة.</li>
+                        <li>متابعة مواعيد حضور الأطباء والفرق الطبية.</li>
+                        <li>التنسيق مع الجهات الطبية المتعاقدة أو الداعمة للخدمات الطبية.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.2.2: PHARMA PREP TEAM ==================== -->
+        <section class="section section-alt" id="pharma-prep">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.2.2</span>
+                    <h3 class="section-title">فريق تجهيز وإدارة الأدوية</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-prescription-bottle-medical"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>تجميع الأدوية الخاصة بالقافلة.</li>
+                        <li>فرز وتصنيف الأدوية حسب التخصصات.</li>
+                        <li>مراجعة الصلاحية والكميات.</li>
+                        <li>تسجيل الأدوية على النظام أو الاستمارات المعتمدة.</li>
+                        <li>تجهيز شنط وأقسام الصيدلية قبل القافلة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.3: ORGANIZATION TEAM ==================== -->
+        <section class="section" id="org-team">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.3</span>
+                    <h3 class="section-title">فريق التنظيم والاستقبال</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-users-gear"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>تنظيم دخول الحالات.</li>
+                        <li>إدارة حركة الانتظار.</li>
+                        <li>استقبال المستفيدين وتوجيههم.</li>
+                        <li>الحفاظ على النظام داخل القافلة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.4: DATA TEAM ==================== -->
+        <section class="section section-alt" id="data-team">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.4</span>
+                    <h3 class="section-title">فريق التسجيل والبيانات</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-database"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>تسجيل بيانات الحالات.</li>
+                        <li>مراجعة الاستمارات.</li>
+                        <li>إدخال ورفع البيانات على النظام.</li>
+                        <li>توثيق الخدمات المقدمة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.5: MEDICAL TEAM ==================== -->
+        <section class="section" id="medical-team">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.5</span>
+                    <h3 class="section-title">الفريق الطبي</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="content-block">
+                    <p>ويشمل الأطباء بمختلف التخصصات، ويكون مسؤولاً عن:</p>
+                </div>
+
+                <div class="team-card accent-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-user-doctor"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>الكشف الطبي على الحالات.</li>
+                        <li>تشخيص الحالات وكتابة الروشتات.</li>
+                        <li>تحديد الحالات التي تحتاج إلى تحويلات أو متابعة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.6: PHARMACY TEAM ==================== -->
+        <section class="section section-alt" id="pharmacy">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.6</span>
+                    <h3 class="section-title">فريق الصيدلية</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-mortar-pestle"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>مراجعة الروشتات.</li>
+                        <li>صرف العلاج للحالات.</li>
+                        <li>تسجيل الأدوية المصروفة.</li>
+                        <li>متابعة المخزون أثناء القافلة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.7: REFERRALS TEAM ==================== -->
+        <section class="section" id="referrals">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.7</span>
+                    <h3 class="section-title">فريق التحويلات والمتابعة</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-share-from-square"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>متابعة الحالات التي تحتاج إلى تحويلات طبية.</li>
+                        <li>التنسيق مع الجهات الطبية المتعاقدة.</li>
+                        <li>متابعة الحالات بعد القافلة عند الحاجة.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.8: LOGISTICS TEAM ==================== -->
+        <section class="section section-alt" id="logistics">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.8</span>
+                    <h3 class="section-title">فريق اللوجستيات والتجهيزات</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-truck"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>تجهيز المكان والمعدات.</li>
+                        <li>توفير الكهرباء والمياه والاحتياجات التشغيلية.</li>
+                        <li>تجهيز اللافتات والطاولات ومستلزمات التشغيل.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 06.9: MEDIA TEAM ==================== -->
+        <section class="section" id="media">
+            <div class="section-container">
+                <div class="section-header sub-header">
+                    <span class="section-number">06.9</span>
+                    <h3 class="section-title">فريق الإعلام والتوثيق</h3>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-card-header">
+                        <div class="team-card-icon"><i class="fas fa-camera"></i></div>
+                        <h4>المسؤوليات</h4>
+                    </div>
+                    <ul class="team-list">
+                        <li>التغطية الإعلامية للقافلة.</li>
+                        <li>توثيق الأنشطة بالصور والفيديو.</li>
+                        <li>إعداد المواد الإعلامية والتقارير التوثيقية.</li>
+                    </ul>
+                </div>
+
+                <div class="info-box info">
+                    <div class="info-box-icon"><i class="fas fa-circle-info"></i></div>
+                    <div class="info-box-content">
+                        <p>ويعمل جميع أفراد القافلة تحت إشراف ومتابعة مباشرة من المتابع المركزي وقائد القافلة، مع الالتزام بالتنسيق الكامل بين الفرق المختلفة لضمان سير العمل بكفاءة وتحقيق أفضل خدمة للمستفيدين.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== FOOTER ==================== -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-heart-pulse"></i>
+                    <span>جمعية صناع الحياة</span>
+                </div>
+                <p class="footer-text">محافظة المنوفية — الملف الطبي</p>
+                <p class="footer-copy">الدليل التشغيلي للقوافل الطبية</p>
+            </div>
+        </footer>
+
+        <!-- Back to Top -->
+        <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
